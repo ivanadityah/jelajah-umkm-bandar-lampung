@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+*.log
+/uploads/
+/storage/
+/vendor/
+/node_modules/
+/tmp/
+/.phpunit.cache/
+.DS_Store
+Thumbs.db
